@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <title>YouTube Ren</title>
+  <style>
+    body { font: 14px/1.4 system-ui, -apple-system, sans-serif; margin: 0; padding: 16px; width: 280px; color: #0f0f0f; }
+    h1 { font-size: 16px; margin: 0 0 12px; }
+    label { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid #eee; cursor: pointer; }
+    label small { display: block; color: #606060; font-size: 12px; }
+    label.sub { padding-left: 14px; }
+    input { width: 18px; height: 18px; accent-color: #c00; flex: none; }
+    p { color: #606060; font-size: 12px; margin: 12px 0 0; }
+  </style>
+</head>
+<body>
+  <h1>YouTube Ren</h1>
+  <label>
+    <span>Skjul Shorts<small>Startside, Abonnementer, søk, kanaler, forslag og menyen</small></span>
+    <input type="checkbox" id="blockShorts">
+  </label>
+  <label class="sub">
+    <span>Åpne Shorts-lenker i vanlig spiller<small>/shorts/… blir til /watch?v=…</small></span>
+    <input type="checkbox" id="redirectShorts">
+  </label>
+  <label>
+    <span>Skjul Premium-meldinger<small>Popups, bannere og «Prøv Premium»</small></span>
+    <input type="checkbox" id="blockPremium">
+  </label>
+  <p>Endringer gjelder med en gang i åpne YouTube-faner.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

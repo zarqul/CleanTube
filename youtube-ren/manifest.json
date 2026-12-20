@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Ren – uten Shorts og Premium-mas",
+  "short_name": "YouTube Ren",
+  "version": "1.0.0",
+  "description": "Skjuler alle Shorts på YouTube (startside, Abonnementer, søk, kanaler, forslag) og fjerner meldinger om å kjøpe YouTube Premium.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
+  "action": {
+    "default_title": "YouTube Ren",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
+      "css": ["block.css"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

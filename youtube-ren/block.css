@@ -1,0 +1,104 @@
+/*
+ * YouTube Ren – CSS-regler.
+ * Reglene gjelder bare når <html> har data-ytr-shorts / data-ytr-premium,
+ * som content.js setter ut fra innstillingene i popupen.
+ */
+
+/* ============================================================
+ * SHORTS
+ * ============================================================ */
+
+/* --- Hele Shorts-hyller (startside, Abonnementer, søk, forslag, kanal) --- */
+html[data-ytr-shorts] ytd-reel-shelf-renderer,
+html[data-ytr-shorts] ytd-rich-shelf-renderer[is-shorts],
+html[data-ytr-shorts] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html[data-ytr-shorts] ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model),
+html[data-ytr-shorts] ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model-v2),
+html[data-ytr-shorts] ytd-rich-section-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] grid-shelf-view-model:has(ytm-shorts-lockup-view-model),
+html[data-ytr-shorts] grid-shelf-view-model:has(ytm-shorts-lockup-view-model-v2),
+html[data-ytr-shorts] grid-shelf-view-model:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-item-section-renderer:has(> #contents > ytd-reel-shelf-renderer),
+html[data-ytr-shorts] ytd-shelf-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] yt-horizontal-list-renderer:has(a[href^="/shorts/"]),
+
+/* --- Enkeltvideoer som er Shorts (rutenett, lister, søk, forslag) --- */
+html[data-ytr-shorts] ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model),
+html[data-ytr-shorts] ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model-v2),
+html[data-ytr-shorts] ytd-rich-item-renderer[is-slim-media],
+html[data-ytr-shorts] ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-video-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-playlist-video-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-playlist-panel-video-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] yt-lockup-view-model:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytm-shorts-lockup-view-model,
+html[data-ytr-shorts] ytm-shorts-lockup-view-model-v2,
+html[data-ytr-shorts] ytd-notification-renderer:has(a[href^="/shorts/"]),
+
+/* --- Shorts i sidemenyen (stor og mini) --- */
+html[data-ytr-shorts] ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html[data-ytr-shorts] ytd-guide-entry-renderer:has(a[href^="/shorts"]),
+html[data-ytr-shorts] ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+html[data-ytr-shorts] ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+html[data-ytr-shorts] ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
+
+/* --- «Shorts»-fanen på kanalsider --- */
+html[data-ytr-shorts] yt-tab-shape[tab-title="Shorts"],
+html[data-ytr-shorts] tp-yt-paper-tab:has(a[href$="/shorts"]),
+
+/* --- Ting som content.js merker (tekstbaserte treff, f.eks. filterbrikker) --- */
+html[data-ytr-shorts] [data-ytr-hidden="shorts"],
+
+/* --- Mobil (m.youtube.com) --- */
+html[data-ytr-shorts] ytm-reel-shelf-renderer,
+html[data-ytr-shorts] ytm-rich-section-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytm-rich-item-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytm-video-with-context-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytm-pivot-bar-item-renderer:has(.pivot-shorts) {
+  display: none !important;
+}
+
+/* ============================================================
+ * PREMIUM-MAS
+ * ============================================================ */
+
+html[data-ytr-premium] ytd-mealbar-promo-renderer,
+html[data-ytr-premium] yt-mealbar-promo-renderer,
+html[data-ytr-premium] tp-yt-paper-dialog:has(ytd-mealbar-promo-renderer),
+html[data-ytr-premium] tp-yt-paper-dialog:has(yt-mealbar-promo-renderer),
+html[data-ytr-premium] tp-yt-paper-dialog:has(yt-upsell-dialog-renderer),
+html[data-ytr-premium] tp-yt-paper-dialog:has(ytd-single-option-survey-renderer),
+html[data-ytr-premium] yt-upsell-dialog-renderer,
+html[data-ytr-premium] ytd-statement-banner-renderer,
+html[data-ytr-premium] ytd-banner-promo-renderer,
+html[data-ytr-premium] ytd-primetime-promo-renderer,
+html[data-ytr-premium] ytd-background-promo-renderer,
+html[data-ytr-premium] ytd-offline-promo-renderer,
+html[data-ytr-premium] ytd-brand-video-shelf-renderer,
+html[data-ytr-premium] ytd-rich-section-renderer:has(ytd-statement-banner-renderer),
+html[data-ytr-premium] ytd-rich-section-renderer:has(ytd-banner-promo-renderer),
+html[data-ytr-premium] ytd-rich-section-renderer:has(ytd-primetime-promo-renderer),
+html[data-ytr-premium] #masthead-ad,
+html[data-ytr-premium] #big-yoodle ytd-statement-banner-renderer,
+
+/* «YouTube Premium»-lenker i sidemenyen («Mer fra YouTube») */
+html[data-ytr-premium] ytd-guide-entry-renderer:has(a[href="/premium"]),
+html[data-ytr-premium] ytd-guide-entry-renderer:has(a[href^="/premium?"]),
+html[data-ytr-premium] ytd-guide-entry-renderer:has(a[href^="https://www.youtube.com/premium"]),
+
+/* Merket av content.js */
+html[data-ytr-premium] [data-ytr-hidden="premium"],
+
+/* Mobil */
+html[data-ytr-premium] ytm-mealbar-promo-renderer,
+html[data-ytr-premium] ytm-statement-banner-renderer,
+html[data-ytr-premium] ytm-promoted-sparkles-web-renderer {
+  display: none !important;
+}
+
+/* Når en Premium-popup er skjult, kan den grå bakgrunnen bli liggende igjen. */
+html[data-ytr-premium][data-ytr-backdrop-fix] tp-yt-iron-overlay-backdrop {
+  display: none !important;
+}
