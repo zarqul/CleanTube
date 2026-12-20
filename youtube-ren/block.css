@@ -11,31 +11,33 @@
 /* --- Hele Shorts-hyller (startside, Abonnementer, søk, forslag, kanal) --- */
 html[data-ytr-shorts] ytd-reel-shelf-renderer,
 html[data-ytr-shorts] ytd-rich-shelf-renderer[is-shorts],
+html[data-ytr-shorts] ytd-rich-shelf-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] ytd-rich-shelf-renderer:has(ytm-shorts-lockup-view-model),
 html[data-ytr-shorts] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
 html[data-ytr-shorts] ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model),
 html[data-ytr-shorts] ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model-v2),
-html[data-ytr-shorts] ytd-rich-section-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-rich-section-renderer:has(a[href*="/shorts/"]),
 html[data-ytr-shorts] grid-shelf-view-model:has(ytm-shorts-lockup-view-model),
 html[data-ytr-shorts] grid-shelf-view-model:has(ytm-shorts-lockup-view-model-v2),
-html[data-ytr-shorts] grid-shelf-view-model:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] grid-shelf-view-model:has(a[href*="/shorts/"]),
 html[data-ytr-shorts] ytd-item-section-renderer:has(> #contents > ytd-reel-shelf-renderer),
-html[data-ytr-shorts] ytd-shelf-renderer:has(a[href^="/shorts/"]),
-html[data-ytr-shorts] yt-horizontal-list-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-shelf-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] yt-horizontal-list-renderer:has(a[href*="/shorts/"]),
 
 /* --- Enkeltvideoer som er Shorts (rutenett, lister, søk, forslag) --- */
-html[data-ytr-shorts] ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-rich-item-renderer:has(a[href*="/shorts/"]),
 html[data-ytr-shorts] ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model),
 html[data-ytr-shorts] ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model-v2),
 html[data-ytr-shorts] ytd-rich-item-renderer[is-slim-media],
-html[data-ytr-shorts] ytd-grid-video-renderer:has(a[href^="/shorts/"]),
-html[data-ytr-shorts] ytd-video-renderer:has(a[href^="/shorts/"]),
-html[data-ytr-shorts] ytd-compact-video-renderer:has(a[href^="/shorts/"]),
-html[data-ytr-shorts] ytd-playlist-video-renderer:has(a[href^="/shorts/"]),
-html[data-ytr-shorts] ytd-playlist-panel-video-renderer:has(a[href^="/shorts/"]),
-html[data-ytr-shorts] yt-lockup-view-model:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] ytd-video-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] ytd-compact-video-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] ytd-playlist-video-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] ytd-playlist-panel-video-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] yt-lockup-view-model:has(a[href*="/shorts/"]),
 html[data-ytr-shorts] ytm-shorts-lockup-view-model,
 html[data-ytr-shorts] ytm-shorts-lockup-view-model-v2,
-html[data-ytr-shorts] ytd-notification-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytd-notification-renderer:has(a[href*="/shorts/"]),
 
 /* --- Shorts i sidemenyen (stor og mini) --- */
 html[data-ytr-shorts] ytd-guide-entry-renderer:has(a[title="Shorts"]),
@@ -53,9 +55,9 @@ html[data-ytr-shorts] [data-ytr-hidden="shorts"],
 
 /* --- Mobil (m.youtube.com) --- */
 html[data-ytr-shorts] ytm-reel-shelf-renderer,
-html[data-ytr-shorts] ytm-rich-section-renderer:has(a[href^="/shorts/"]),
-html[data-ytr-shorts] ytm-rich-item-renderer:has(a[href^="/shorts/"]),
-html[data-ytr-shorts] ytm-video-with-context-renderer:has(a[href^="/shorts/"]),
+html[data-ytr-shorts] ytm-rich-section-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] ytm-rich-item-renderer:has(a[href*="/shorts/"]),
+html[data-ytr-shorts] ytm-video-with-context-renderer:has(a[href*="/shorts/"]),
 html[data-ytr-shorts] ytm-pivot-bar-item-renderer:has(.pivot-shorts) {
   display: none !important;
 }

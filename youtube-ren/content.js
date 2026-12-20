@@ -12,6 +12,8 @@
   let settings = { ...DEFAULTS };
   const root = document.documentElement;
 
+  console.info("[CleanTube] aktiv på", location.href);
+
   // Slå på med en gang (før lagringen er lest), så Shorts ikke blinker forbi.
   apply();
 
@@ -50,9 +52,9 @@
     "click",
     (e) => {
       if (!settings.blockShorts || !settings.redirectShorts) return;
-      const a = e.target.closest && e.target.closest('a[href^="/shorts/"]');
+      const a = e.target.closest && e.target.closest('a[href*="/shorts/"]');
       if (!a) return;
-      const m = a.getAttribute("href").match(/^\/shorts\/([A-Za-z0-9_-]{6,})/);
+      const m = new URL(a.href, location.href).pathname.match(/^\/shorts\/([A-Za-z0-9_-]{6,})/);
       if (!m) return;
       e.preventDefault();
       e.stopImmediatePropagation();
@@ -92,9 +94,9 @@
 
       // Seksjoner med overskrift "Shorts" (f.eks. i søk og Abonnementer).
       document
-        .querySelectorAll("ytd-rich-section-renderer, ytd-item-section-renderer, ytd-shelf-renderer")
+        .querySelectorAll("ytd-rich-section-renderer, ytd-rich-shelf-renderer, ytd-item-section-renderer, ytd-shelf-renderer")
         .forEach((sec) => {
-          const title = sec.querySelector("#title, #title-text, h2");
+          const title = sec.querySelector("#title, #title-text, h2, h3");
           if (title && (title.textContent || "").trim().toLowerCase() === "shorts") mark(sec, "shorts");
         });
     }
