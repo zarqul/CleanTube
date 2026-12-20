@@ -1,5 +1,5 @@
 /*
- * YouTube Ren – innholdsskript.
+ * CleanTube – innholdsskript.
  * - Slår CSS-reglene av/på etter innstillingene.
  * - Sender /shorts/<id> videre til vanlig videospiller (/watch?v=<id>).
  * - Skjuler tekstbaserte Shorts-elementer (filterbrikker o.l.).

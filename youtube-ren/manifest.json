@@ -1,13 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "YouTube Ren – uten Shorts og Premium-mas",
-  "short_name": "YouTube Ren",
+  "name": "CleanTube – uten Shorts og Premium-mas",
+  "short_name": "CleanTube",
   "version": "1.0.0",
   "description": "Skjuler alle Shorts på YouTube (startside, Abonnementer, søk, kanaler, forslag) og fjerner meldinger om å kjøpe YouTube Premium.",
   "permissions": ["storage"],
   "host_permissions": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
   "action": {
-    "default_title": "YouTube Ren",
+    "default_title": "CleanTube",
     "default_popup": "popup.html"
   },
   "content_scripts": [
